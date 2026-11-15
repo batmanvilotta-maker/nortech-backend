@@ -1,5 +1,12 @@
 [
 {
+"id": 20103,
+"name": "PC AMD Athlon 3000G 8GB RAM 240GB SSD GAB KIT WIFI",
+"price": 491884,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/PC-CUSTOM-MODELO-48_600.jpg",
+"category": "pcs-armadas"
+},
+{
 "id": 19551,
 "name": "PC Armada AMD Athlon 3000G 8GB 256GB NVME KIT",
 "price": 533140,
@@ -11,6 +18,13 @@
 "name": "PC Armada AMD Ryzen 3 3200G 8GB 256GB GAB KIT",
 "price": 539856,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/PC-ML1-ARMADA-GAMER_600.jpg",
+"category": "pcs-armadas"
+},
+{
+"id": 19285,
+"name": "PC Ryzen 3 3200G 8GB RAM SSD 240 GB WIFI",
+"price": 540644,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/PC-CUSTOM-MODELO-02_600.jpg",
 "category": "pcs-armadas"
 },
 {
@@ -32,6 +46,13 @@
 "name": "PC Gamer Powered by MSI Essential AMD Ryzen 3 3200G A520 8GB RAM 256GB NVMe 550W Bronze WIFI",
 "price": 740146,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/PC-CUSTOM-MSI-21_600.jpg",
+"category": "pcs-armadas"
+},
+{
+"id": 20104,
+"name": "PC AMD Athlon 3000G 16GB RAM 512GB SSD GAB KIT WIFI",
+"price": 765492,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/PC-CUSTOM-MODELO-49_600.jpg",
 "category": "pcs-armadas"
 },
 {
@@ -483,13 +504,6 @@
 "category": "pcs-armadas"
 },
 {
-"id": 20318,
-"name": "PC Gamer AMD Ryzen 7 5700x RTX 5060 8GB B550 16GB RAM 1TB NVMe 650W Gold WIFI",
-"price": 2974659,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/PC-CUSTOM-MODELO-60_600.jpg",
-"category": "pcs-armadas"
-},
-{
 "id": 20365,
 "name": "PC Powered by MSI Ultimate AMD Ryzen 7 5700X B550 32GB RAM 1TB RTX 5060 850W Gold Cpu Cooler WIFI",
 "price": 3061495,
@@ -515,6 +529,13 @@
 "name": "PC Gamer Powered by MSI Advanced AMD Ryzen 7 8700G B850 32GB RAM 1TB NVMe 850W Gold + Water 240 WIFI",
 "price": 3318292,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/PC-CUSTOM-MSI-09_600.jpg",
+"category": "pcs-armadas"
+},
+{
+"id": 20382,
+"name": "PC Gamer AMD Ryzen 5 7600 RTX 5060 Ti 8GB B650 16GB RAM 1TB NVMe 750W Gold WIFI",
+"price": 3466709,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/PC-CUSTOM-MODELO-62_600.jpg",
 "category": "pcs-armadas"
 },
 {
@@ -588,10 +609,10 @@
 "category": "pcs-armadas"
 },
 {
-"id": 19286,
-"name": "PC Gamer Intel I7 12700 32GB RAM 1TB NVME RTX 5070 12GB WIFI",
-"price": 5301287,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/PC-CUSTOM-MODELO-03_600.jpg",
+"id": 20387,
+"name": "PC Gamer AMD Ryzen 7 7700 RTX 5060 Ti 8GB B650 32GB RAM 2TB NVMe 750W Gold WIFI",
+"price": 5019738,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/PC-CUSTOM-MODELO-67_600.jpg",
 "category": "pcs-armadas"
 },
 {
@@ -1449,6 +1470,13 @@
 "category": "gpus"
 },
 {
+"id": 16830,
+"name": "Placa de Video MSI Nvidia Geforce RTX 5060 TI Gaming OC 8GB GDDR7",
+"price": 1401620,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/912-V536-026_600.jpg",
+"category": "gpus"
+},
+{
 "id": 20655,
 "name": "Placa de Video Gigabyte Nvidia Geforce RTX 5060 TI Windforce Max 8GB OC GDDR7",
 "price": 1458430,
@@ -1596,6 +1624,13 @@
 "category": "motherboards"
 },
 {
+"id": 7594,
+"name": "Motherboard Biostar B550M H 3.0 AM4",
+"price": 153180,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/B550MH-3.0_600.jpg",
+"category": "motherboards"
+},
+{
 "id": 16653,
 "name": "Motherboard Asus Prime H610M-F DDR4 R2.0 S1700",
 "price": 153640,
@@ -1635,6 +1670,13 @@
 "name": "Motherboard MSI PRO A620AM-B EVO AM5 DDR5",
 "price": 166520,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/PRO-A620AM-B-EVO_600.jpg",
+"category": "motherboards"
+},
+{
+"id": 14924,
+"name": "Motherboard Asus Prime A620M-K DDR5 AM5",
+"price": 180205,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/90MB1F40-M0EAY0_600.jpg",
 "category": "motherboards"
 },
 {
@@ -1974,13 +2016,6 @@
 "category": "motherboards"
 },
 {
-"id": 16510,
-"name": "Motherboard Gigabyte B850 Eagle Wifi 6e DDR5 AM5",
-"price": 441370,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/B850-EAGLE-WIFI6E_600.jpg",
-"category": "motherboards"
-},
-{
 "id": 20600,
 "name": "Motherboard MSI B850-S Pro Evo Wifi AM5 DDR5",
 "price": 464255,
@@ -2013,13 +2048,6 @@
 "name": "Motherboard Asus TUF Gaming B850M-E Wifi DDR5 AM5",
 "price": 489440,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/90MB1LS0-M0EAY0_600.jpg",
-"category": "motherboards"
-},
-{
-"id": 19981,
-"name": "Motherboard Asus Prime X870-P WIFI 7 - AM5 DDR5",
-"price": 503861,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/90MB1IS0-MVAAY0_600.jpg",
 "category": "motherboards"
 },
 {
@@ -2555,13 +2583,6 @@
 "category": "ram"
 },
 {
-"id": 12893,
-"name": "Memoria Ram Adata XPG Lancer Black RGB 16GB 5600 Mhz DDR5",
-"price": 676545,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/AX5U5600C3616G-CLARBK_600.jpg",
-"category": "ram"
-},
-{
 "id": 20929,
 "name": "Memoria Ram Adata XPG Lancer Black RGB 16GB 5600 Mhz CL46 DDR5",
 "price": 680800,
@@ -3063,13 +3084,6 @@
 "name": "Disco Solido SSD 500GB Adata Legend 860 M.2 NVMe PCIe Gen4 x4",
 "price": 263235,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/SLEG-860-500GCS_600.jpg",
-"category": "almacenamiento"
-},
-{
-"id": 14870,
-"name": "Disco Solido SSD 960GB Hiksemi Wave SATA III (Similar 1TB)",
-"price": 294515,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/HS-SSD-WAVE-960G_600.jpg",
 "category": "almacenamiento"
 },
 {
@@ -3647,13 +3661,6 @@
 "category": "fuentes"
 },
 {
-"id": 18826,
-"name": "Fuente 750W Cooler Master MWE 80 PLUS Gold V3",
-"price": 167210,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/MPE-7506-ACAG-BAR_600.jpg",
-"category": "fuentes"
-},
-{
 "id": 20568,
 "name": "Fuente CORSAIR CX-M Series CX650M 650W ATX 3.1 Cybenetics Bronze Semi-Modular",
 "price": 176985,
@@ -3882,6 +3889,13 @@
 "name": "Gabinete ATX Performance Kit X3 6810 - 500W Gen",
 "price": 55200,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/LP-ATX500- L903_600.jpg",
+"category": "gabinetes"
+},
+{
+"id": 14936,
+"name": "Gabinete Kit Melody MKG550-7 - 550W Gen",
+"price": 55315,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/MKG550-7_600.jpg",
 "category": "gabinetes"
 },
 {
@@ -4438,13 +4452,6 @@
 "category": "refrigeracion"
 },
 {
-"id": 17906,
-"name": "Fan Cooler 120mm Xigmatek Z20F FRGB",
-"price": 10695,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/xigmatek-fan-120-Z20f-FRGB_600.jpg",
-"category": "refrigeracion"
-},
-{
 "id": 19583,
 "name": "Controladora Lovingcool K3 5v - Black (pwm hub y argb hub x10)",
 "price": 11270,
@@ -4554,13 +4561,6 @@
 "name": "CPU Cooler Cooler Master DT621 R1",
 "price": 101660,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/MAY-D6PN-220PK-R1_600.jpg",
-"category": "refrigeracion"
-},
-{
-"id": 20530,
-"name": "CPU Cooler Cooler Master Hyper 212 RGB BLACK EDITION",
-"price": 114908,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/RR-212S-20PC-R2_600.jpg",
 "category": "refrigeracion"
 },
 {
@@ -4890,13 +4890,6 @@
 "name": "CPU Water Cooler 240mm ASUS ROG RYUO III 240 White ARGB",
 "price": 476790,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/90RC00J2-M0AAY0_600.jpg",
-"category": "refrigeracion"
-},
-{
-"id": 19452,
-"name": "CPU Water Cooler 360mm Xigmatek Connect Ultra Arctic 360 ARGB - White",
-"price": 478975,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/EN48388_600.jpg",
 "category": "refrigeracion"
 },
 {
@@ -5320,17 +5313,17 @@
 "category": "perifericos"
 },
 {
-"id": 5315,
-"name": "Mouse Logitech M170 Negro Inalambrico",
-"price": 15755,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/910-004940_600.jpg",
-"category": "perifericos"
-},
-{
 "id": 14317,
 "name": "Mouse Logitech M170 Blue Grey Inalambrico",
 "price": 15755,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/910-006863_600.jpg",
+"category": "perifericos"
+},
+{
+"id": 5315,
+"name": "Mouse Logitech M170 Negro Inalambrico",
+"price": 15755,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/910-004940_600.jpg",
 "category": "perifericos"
 },
 {
@@ -6276,13 +6269,6 @@
 "name": "Teclado Mecanico 75% Redragon Ucal K673 RGB Pro - Switch Red - Wired/2.4Ghz/BT - Cream/Purple/Green",
 "price": 111320,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/6950376728173_600.jpg",
-"category": "perifericos"
-},
-{
-"id": 9785,
-"name": "Auricular c mic Redragon ZEUS X H510 RGB",
-"price": 111780,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/6950376705914_600.jpg",
 "category": "perifericos"
 },
 {
