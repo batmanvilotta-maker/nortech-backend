@@ -1708,17 +1708,17 @@
 "category": "motherboards"
 },
 {
-"id": 20048,
-"name": "Motherboard MSI B550M A Pro AM4",
-"price": 162035,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/911-7C96-067_600.jpg",
-"category": "motherboards"
-},
-{
 "id": 20359,
 "name": "Motherboard MSI B550M A Pro AM4",
 "price": 162035,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/911-7C96-060_600.jpg",
+"category": "motherboards"
+},
+{
+"id": 20048,
+"name": "Motherboard MSI B550M A Pro AM4",
+"price": 162035,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/911-7C96-067_600.jpg",
 "category": "motherboards"
 },
 {
@@ -2048,13 +2048,6 @@
 "name": "Motherboard Asus Prime B850 Plus DDR5 AM5",
 "price": 406755,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/90MB1LC0-M0EAY0_600.jpg",
-"category": "motherboards"
-},
-{
-"id": 20488,
-"name": "Motherboard MSI B850M GAMING PRO WIFI6E AM5 DDR5",
-"price": 408595,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/911-7E88-003_600.jpg",
 "category": "motherboards"
 },
 {
@@ -2608,13 +2601,6 @@
 "name": "Memoria Sodimm Ram Memox 16GB 4800Mhz DDR5",
 "price": 651475,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/MMD516G48S_600.jpg",
-"category": "ram"
-},
-{
-"id": 13992,
-"name": "Memoria RAM Corsair Vengeance Black 16GB 5200 Mhz DDR5",
-"price": 671945,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/CMK16GX5M1B5200C40_600.jpg",
 "category": "ram"
 },
 {
@@ -3598,6 +3584,13 @@
 "category": "fuentes"
 },
 {
+"id": 16409,
+"name": "Fuente 700W Adata XPG Probe 80 Plus Bronze",
+"price": 124200,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/PROBE700B-BKCAR_600.jpg",
+"category": "fuentes"
+},
+{
 "id": 19955,
 "name": "Fuente 650W Gigabyte P650G PG5 80 Plus Gold",
 "price": 125350,
@@ -4078,6 +4071,13 @@
 "name": "Gabinete Gigabyte C102G ICE TG Glass Fan x2",
 "price": 99015,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/GB-C102GI_600.jpg",
+"category": "gabinetes"
+},
+{
+"id": 20852,
+"name": "Gabinete Cooler Master Elite 461 White ARGB - Fan x3",
+"price": 100280,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/E461-WGNN-S00_600.jpg",
 "category": "gabinetes"
 },
 {
@@ -5236,13 +5236,6 @@
 "category": "monitores"
 },
 {
-"id": 20982,
-"name": "Monitor Gamer Rapid IPS MSI 27\" MAG 275QF WQHD 200Hz - HDMI - 0.5ms",
-"price": 488980,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/9S6-3CAA1M-001_600.jpg",
-"category": "monitores"
-},
-{
 "id": 21127,
 "name": "Monitor LED IPS 27\" Arkham Gaming QHD 275Hz 0.5ms - HDMI/DP",
 "price": 492660,
@@ -5296,13 +5289,6 @@
 "name": "Monitor Gamer Rapid VA MSI 32\" MAG 321CQF E18 WQHD CURVO 180Hz - HDMI - 0.5ms",
 "price": 646530,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/9S6-3DE04T-031_600.jpg",
-"category": "monitores"
-},
-{
-"id": 21209,
-"name": "Monitor de Diseño - LED IPS 27\" Asus Proart PA278QV-J QHD 120Hz 5ms - HDMI/DP",
-"price": 770845,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/90LM05L1-B01KY1_600.jpg",
 "category": "monitores"
 },
 {
@@ -6230,17 +6216,17 @@
 "category": "perifericos"
 },
 {
-"id": 12146,
-"name": "Teclado Mecanico 60% Redragon Fizz Pro K616 Grey/White RGB Red Switches",
-"price": 85790,
-"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/6950376714398_600.jpg",
-"category": "perifericos"
-},
-{
 "id": 13334,
 "name": "Mouse HyperX Pulsefire Haste 2 Black",
 "price": 85790,
 "img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/6N0A7AA_600.jpg",
+"category": "perifericos"
+},
+{
+"id": 12146,
+"name": "Teclado Mecanico 60% Redragon Fizz Pro K616 Grey/White RGB Red Switches",
+"price": 85790,
+"img": "https://www.maximus.com.ar/Temp/App_WebSite/App_PictureFiles/Items/6950376714398_600.jpg",
 "category": "perifericos"
 },
 {
